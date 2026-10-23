@@ -36,10 +36,13 @@ export function setCharTimeline(
       invalidateOnRefresh: true,
     },
   });
-  let screenLight: any, monitor: any;
-  character?.children.forEach((object: any) => {
+  type MatObj = THREE.Object3D & { material: THREE.MeshStandardMaterial };
+  let screenLight!: MatObj, monitor!: MatObj;
+  character?.children.forEach((o) => {
+    const object = o as MatObj;
     if (object.name === "Plane004") {
-      object.children.forEach((child: any) => {
+      object.children.forEach((c) => {
+        const child = c as MatObj;
         child.material.transparent = true;
         child.material.opacity = 0;
         if (child.material.name === "Material.018") {
@@ -60,7 +63,7 @@ export function setCharTimeline(
       screenLight = object;
     }
   });
-  let neckBone = character?.getObjectByName("spine005");
+  const neckBone = character?.getObjectByName("spine005");
   if (window.innerWidth > 1024) {
     if (character) {
       tl1
