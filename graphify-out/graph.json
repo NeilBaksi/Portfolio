@@ -4,17 +4,30 @@
   "graph": {},
   "nodes": [
     {
-      "label": "Project",
+      "label": "PointerProps",
       "file_type": "code",
-      "source_file": "src/components/Projects.tsx",
-      "source_location": "L22",
+      "source_file": "src/components/TechStack.tsx",
+      "source_location": "L104",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
-      "id": "src_components_projects_project",
+      "id": "src_components_techstack_pointerprops",
       "community": 0,
       "community_name": "MainContainer.tsx",
-      "norm_label": "project"
+      "norm_label": "pointerprops"
+    },
+    {
+      "label": "SphereProps",
+      "file_type": "code",
+      "source_file": "src/components/TechStack.tsx",
+      "source_location": "L43",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "src_components_techstack_sphereprops",
+      "community": 0,
+      "community_name": "MainContainer.tsx",
+      "norm_label": "sphereprops"
     },
     {
       "label": "ParaElement",
@@ -43,43 +56,121 @@
       "norm_label": "project"
     },
     {
-      "label": "LoadingType",
+      "label": "VisibleLens",
       "file_type": "code",
-      "source_file": "src/context/LoadingProvider.tsx",
+      "source_file": "src/data/lens.ts",
+      "source_location": "L11",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "src_data_lens_visiblelens",
+      "community": 11,
+      "community_name": "portfolio.ts",
+      "norm_label": "visiblelens"
+    },
+    {
+      "label": "CaseStudyCard",
+      "file_type": "code",
+      "source_file": "src/types/portfolio.ts",
+      "source_location": "L30",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "src_types_portfolio_casestudycard",
+      "community": 11,
+      "community_name": "portfolio.ts",
+      "norm_label": "casestudycard"
+    },
+    {
+      "label": "Confidence",
+      "file_type": "code",
+      "source_file": "src/types/portfolio.ts",
+      "source_location": "L2",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "src_types_portfolio_confidence",
+      "community": 11,
+      "community_name": "portfolio.ts",
+      "norm_label": "confidence"
+    },
+    {
+      "label": "Decision",
+      "file_type": "code",
+      "source_file": "src/types/portfolio.ts",
       "source_location": "L10",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
-      "id": "src_context_loadingprovider_loadingtype",
+      "id": "src_types_portfolio_decision",
       "community": 11,
-      "community_name": "App.tsx",
-      "norm_label": "loadingtype"
+      "community_name": "portfolio.ts",
+      "norm_label": "decision"
     },
     {
-      "label": "PointerProps",
+      "label": "LensItem",
       "file_type": "code",
-      "source_file": "src/components/TechStack.tsx",
-      "source_location": "L104",
+      "source_file": "src/types/portfolio.ts",
+      "source_location": "L5",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
-      "id": "src_components_techstack_pointerprops",
-      "community": 14,
-      "community_name": "TechStack.tsx",
-      "norm_label": "pointerprops"
+      "id": "src_types_portfolio_lensitem",
+      "community": 11,
+      "community_name": "portfolio.ts",
+      "norm_label": "lensitem"
     },
     {
-      "label": "SphereProps",
+      "label": "ProductLens",
       "file_type": "code",
-      "source_file": "src/components/TechStack.tsx",
-      "source_location": "L43",
+      "source_file": "src/types/portfolio.ts",
+      "source_location": "L12",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
-      "id": "src_components_techstack_sphereprops",
-      "community": 14,
-      "community_name": "TechStack.tsx",
-      "norm_label": "sphereprops"
+      "id": "src_types_portfolio_productlens",
+      "community": 11,
+      "community_name": "portfolio.ts",
+      "norm_label": "productlens"
+    },
+    {
+      "label": "Project",
+      "file_type": "code",
+      "source_file": "src/types/portfolio.ts",
+      "source_location": "L21",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "src_types_portfolio_project",
+      "community": 11,
+      "community_name": "portfolio.ts",
+      "norm_label": "project"
+    },
+    {
+      "label": "Source",
+      "file_type": "code",
+      "source_file": "src/types/portfolio.ts",
+      "source_location": "L4",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "src_types_portfolio_source",
+      "community": 11,
+      "community_name": "portfolio.ts",
+      "norm_label": "source"
+    },
+    {
+      "label": "SourceKind",
+      "file_type": "code",
+      "source_file": "src/types/portfolio.ts",
+      "source_location": "L3",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "src_types_portfolio_sourcekind",
+      "community": 11,
+      "community_name": "portfolio.ts",
+      "norm_label": "sourcekind"
     },
     {
       "label": "SplitText",
@@ -106,6 +197,19 @@
       "community": 18,
       "community_name": "gsap-splittext.d.ts",
       "norm_label": "splittextvars"
+    },
+    {
+      "label": "LoadingType",
+      "file_type": "code",
+      "source_file": "src/context/LoadingProvider.tsx",
+      "source_location": "L10",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "src_context_loadingprovider_loadingtype",
+      "community": 6,
+      "community_name": "Scene.tsx",
+      "norm_label": "loadingtype"
     },
     {
       "label": "About()",
@@ -183,7 +287,7 @@
       "label": "MainContainer()",
       "file_type": "code",
       "source_file": "src/components/MainContainer.tsx",
-      "source_location": "L16",
+      "source_location": "L17",
       "_callable": true,
       "_origin": "ast",
       "id": "src_components_maincontainer_maincontainer",
@@ -204,18 +308,6 @@
       "norm_label": "navbar()"
     },
     {
-      "label": "PROJECTS",
-      "file_type": "code",
-      "source_file": "src/components/Projects.tsx",
-      "source_location": "L30",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "src_components_projects_projects",
-      "community": 0,
-      "community_name": "MainContainer.tsx",
-      "norm_label": "projects"
-    },
-    {
       "label": "SocialIcons()",
       "file_type": "code",
       "source_file": "src/components/SocialIcons.tsx",
@@ -226,6 +318,42 @@
       "community": 0,
       "community_name": "MainContainer.tsx",
       "norm_label": "socialicons()"
+    },
+    {
+      "label": "Pointer()",
+      "file_type": "code",
+      "source_file": "src/components/TechStack.tsx",
+      "source_location": "L109",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "src_components_techstack_pointer",
+      "community": 0,
+      "community_name": "MainContainer.tsx",
+      "norm_label": "pointer()"
+    },
+    {
+      "label": "SphereGeo()",
+      "file_type": "code",
+      "source_file": "src/components/TechStack.tsx",
+      "source_location": "L51",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "src_components_techstack_spheregeo",
+      "community": 0,
+      "community_name": "MainContainer.tsx",
+      "norm_label": "spheregeo()"
+    },
+    {
+      "label": "TechStack()",
+      "file_type": "code",
+      "source_file": "src/components/TechStack.tsx",
+      "source_location": "L137",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "src_components_techstack_techstack",
+      "community": 0,
+      "community_name": "MainContainer.tsx",
+      "norm_label": "techstack()"
     },
     {
       "label": "setSplitText()",
@@ -300,88 +428,76 @@
       "norm_label": "exceptioninfo()"
     },
     {
-      "label": "App()",
+      "label": "ProductLens()",
       "file_type": "code",
-      "source_file": "src/App.tsx",
-      "source_location": "L8",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "src_app_app",
-      "community": 11,
-      "community_name": "App.tsx",
-      "norm_label": "app()"
-    },
-    {
-      "label": "CharacterModel()",
-      "file_type": "code",
-      "source_file": "src/components/Character/index.tsx",
-      "source_location": "L3",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "src_components_character_index_charactermodel",
-      "community": 11,
-      "community_name": "App.tsx",
-      "norm_label": "charactermodel()"
-    },
-    {
-      "label": "Loading()",
-      "file_type": "code",
-      "source_file": "src/components/Loading.tsx",
-      "source_location": "L7",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "src_components_loading_loading",
-      "community": 11,
-      "community_name": "App.tsx",
-      "norm_label": "loading()"
-    },
-    {
-      "label": "initialFX()",
-      "file_type": "code",
-      "source_file": "src/components/utils/initialFX.ts",
+      "source_file": "src/components/ProductLens.tsx",
       "source_location": "L5",
       "_callable": true,
       "_origin": "ast",
-      "id": "src_components_utils_initialfx_initialfx",
+      "id": "src_components_productlens_productlens",
       "community": 11,
-      "community_name": "App.tsx",
-      "norm_label": "initialfx()"
+      "community_name": "portfolio.ts",
+      "norm_label": "productlens()"
     },
     {
-      "label": "LoopText()",
+      "label": "ProductManagement()",
       "file_type": "code",
-      "source_file": "src/components/utils/initialFX.ts",
-      "source_location": "L83",
+      "source_file": "src/components/ProductManagement.tsx",
+      "source_location": "L5",
       "_callable": true,
       "_origin": "ast",
-      "id": "src_components_utils_initialfx_looptext",
+      "id": "src_components_productmanagement_productmanagement",
       "community": 11,
-      "community_name": "App.tsx",
-      "norm_label": "looptext()"
+      "community_name": "portfolio.ts",
+      "norm_label": "productmanagement()"
     },
     {
-      "label": "LoadingProvider()",
+      "label": "Projects()",
       "file_type": "code",
-      "source_file": "src/context/LoadingProvider.tsx",
-      "source_location": "L18",
+      "source_file": "src/components/Projects.tsx",
+      "source_location": "L24",
       "_callable": true,
       "_origin": "ast",
-      "id": "src_context_loadingprovider_loadingprovider",
+      "id": "src_components_projects_projects",
       "community": 11,
-      "community_name": "App.tsx",
-      "norm_label": "loadingprovider()"
+      "community_name": "portfolio.ts",
+      "norm_label": "projects()"
     },
     {
-      "label": "useLoading()",
+      "label": "item()",
       "file_type": "code",
-      "source_file": "src/context/LoadingProvider.tsx",
-      "source_location": "L37",
+      "source_file": "src/components/__tests__/Projects.test.tsx",
+      "source_location": "L8",
       "_callable": true,
       "_origin": "ast",
-      "id": "src_context_loadingprovider_useloading",
+      "id": "src_components_tests_projects_test_item",
       "community": 11,
-      "community_name": "App.tsx",
-      "norm_label": "useloading()"
+      "community_name": "portfolio.ts",
+      "norm_label": "item()"
+    },
+    {
+      "label": "visible()",
+      "file_type": "code",
+      "source_file": "src/data/lens.ts",
+      "source_location": "L8",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "src_data_lens_visible",
+      "community": 11,
+      "community_name": "portfolio.ts",
+      "norm_label": "visible()"
+    },
+    {
+      "label": "claudeA()",
+      "file_type": "code",
+      "source_file": "src/data/projects.ts",
+      "source_location": "L3",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "src_data_projects_claudea",
+      "community": 11,
+      "community_name": "portfolio.ts",
+      "norm_label": "claudea()"
     },
     {
       "label": "abort()",
@@ -526,42 +642,6 @@
       "community": 13,
       "community_name": "createWasm",
       "norm_label": "tryparseasdatauri()"
-    },
-    {
-      "label": "Pointer()",
-      "file_type": "code",
-      "source_file": "src/components/TechStack.tsx",
-      "source_location": "L109",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "src_components_techstack_pointer",
-      "community": 14,
-      "community_name": "TechStack.tsx",
-      "norm_label": "pointer()"
-    },
-    {
-      "label": "SphereGeo()",
-      "file_type": "code",
-      "source_file": "src/components/TechStack.tsx",
-      "source_location": "L51",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "src_components_techstack_spheregeo",
-      "community": 14,
-      "community_name": "TechStack.tsx",
-      "norm_label": "spheregeo()"
-    },
-    {
-      "label": "TechStack()",
-      "file_type": "code",
-      "source_file": "src/components/TechStack.tsx",
-      "source_location": "L137",
-      "_callable": true,
-      "_origin": "ast",
-      "id": "src_components_techstack_techstack",
-      "community": 14,
-      "community_name": "TechStack.tsx",
-      "norm_label": "techstack()"
     },
     {
       "label": "A()",
@@ -1164,6 +1244,30 @@
       "norm_label": "wrappointer()"
     },
     {
+      "label": "App()",
+      "file_type": "code",
+      "source_file": "src/App.tsx",
+      "source_location": "L8",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "src_app_app",
+      "community": 6,
+      "community_name": "Scene.tsx",
+      "norm_label": "app()"
+    },
+    {
+      "label": "CharacterModel()",
+      "file_type": "code",
+      "source_file": "src/components/Character/index.tsx",
+      "source_location": "L3",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "src_components_character_index_charactermodel",
+      "community": 6,
+      "community_name": "Scene.tsx",
+      "norm_label": "charactermodel()"
+    },
+    {
       "label": "Scene()",
       "file_type": "code",
       "source_file": "src/components/Character/Scene.tsx",
@@ -1320,6 +1424,18 @@
       "norm_label": "handleresize()"
     },
     {
+      "label": "Loading()",
+      "file_type": "code",
+      "source_file": "src/components/Loading.tsx",
+      "source_location": "L7",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "src_components_loading_loading",
+      "community": 6,
+      "community_name": "Scene.tsx",
+      "norm_label": "loading()"
+    },
+    {
       "label": "setProgress()",
       "file_type": "code",
       "source_file": "src/components/Loading.tsx",
@@ -1354,6 +1470,54 @@
       "community": 6,
       "community_name": "Scene.tsx",
       "norm_label": "setchartimeline()"
+    },
+    {
+      "label": "initialFX()",
+      "file_type": "code",
+      "source_file": "src/components/utils/initialFX.ts",
+      "source_location": "L5",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "src_components_utils_initialfx_initialfx",
+      "community": 6,
+      "community_name": "Scene.tsx",
+      "norm_label": "initialfx()"
+    },
+    {
+      "label": "LoopText()",
+      "file_type": "code",
+      "source_file": "src/components/utils/initialFX.ts",
+      "source_location": "L83",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "src_components_utils_initialfx_looptext",
+      "community": 6,
+      "community_name": "Scene.tsx",
+      "norm_label": "looptext()"
+    },
+    {
+      "label": "LoadingProvider()",
+      "file_type": "code",
+      "source_file": "src/context/LoadingProvider.tsx",
+      "source_location": "L18",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "src_context_loadingprovider_loadingprovider",
+      "community": 6,
+      "community_name": "Scene.tsx",
+      "norm_label": "loadingprovider()"
+    },
+    {
+      "label": "useLoading()",
+      "file_type": "code",
+      "source_file": "src/context/LoadingProvider.tsx",
+      "source_location": "L37",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "src_context_loadingprovider_useloading",
+      "community": 6,
+      "community_name": "Scene.tsx",
+      "norm_label": "useloading()"
     },
     {
       "label": "AttributeOctahedronTransform()",
@@ -1673,6 +1837,17 @@
       "norm_label": "maincontainer.tsx"
     },
     {
+      "label": "TechStack",
+      "file_type": "code",
+      "source_file": "src/components/MainContainer.tsx",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "src_components_maincontainer_techstack",
+      "community": 0,
+      "community_name": "MainContainer.tsx",
+      "norm_label": "techstack"
+    },
+    {
       "label": "Navbar.tsx",
       "file_type": "code",
       "source_file": "src/components/Navbar.tsx",
@@ -1684,28 +1859,6 @@
       "norm_label": "navbar.tsx"
     },
     {
-      "label": "Projects.tsx",
-      "file_type": "code",
-      "source_file": "src/components/Projects.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_components_projects",
-      "community": 0,
-      "community_name": "MainContainer.tsx",
-      "norm_label": "projects.tsx"
-    },
-    {
-      "label": "TECH_ICONS",
-      "file_type": "code",
-      "source_file": "src/components/Projects.tsx",
-      "source_location": "L13",
-      "_origin": "ast",
-      "id": "src_components_projects_tech_icons",
-      "community": 0,
-      "community_name": "MainContainer.tsx",
-      "norm_label": "tech_icons"
-    },
-    {
       "label": "SocialIcons.tsx",
       "file_type": "code",
       "source_file": "src/components/SocialIcons.tsx",
@@ -1715,6 +1868,72 @@
       "community": 0,
       "community_name": "MainContainer.tsx",
       "norm_label": "socialicons.tsx"
+    },
+    {
+      "label": "TechStack.tsx",
+      "file_type": "code",
+      "source_file": "src/components/TechStack.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_components_techstack",
+      "community": 0,
+      "community_name": "MainContainer.tsx",
+      "norm_label": "techstack.tsx"
+    },
+    {
+      "label": "imageUrls",
+      "file_type": "code",
+      "source_file": "src/components/TechStack.tsx",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "src_components_techstack_imageurls",
+      "community": 0,
+      "community_name": "MainContainer.tsx",
+      "norm_label": "imageurls"
+    },
+    {
+      "label": "sphereGeometry",
+      "file_type": "code",
+      "source_file": "src/components/TechStack.tsx",
+      "source_location": "L37",
+      "_origin": "ast",
+      "id": "src_components_techstack_spheregeometry",
+      "community": 0,
+      "community_name": "MainContainer.tsx",
+      "norm_label": "spheregeometry"
+    },
+    {
+      "label": "spheres",
+      "file_type": "code",
+      "source_file": "src/components/TechStack.tsx",
+      "source_location": "L39",
+      "_origin": "ast",
+      "id": "src_components_techstack_spheres",
+      "community": 0,
+      "community_name": "MainContainer.tsx",
+      "norm_label": "spheres"
+    },
+    {
+      "label": "textureLoader",
+      "file_type": "code",
+      "source_file": "src/components/TechStack.tsx",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "src_components_techstack_textureloader",
+      "community": 0,
+      "community_name": "MainContainer.tsx",
+      "norm_label": "textureloader"
+    },
+    {
+      "label": "textures",
+      "file_type": "code",
+      "source_file": "src/components/TechStack.tsx",
+      "source_location": "L35",
+      "_origin": "ast",
+      "id": "src_components_techstack_textures",
+      "community": 0,
+      "community_name": "MainContainer.tsx",
+      "norm_label": "textures"
     },
     {
       "label": "Work.test.tsx",
@@ -1948,103 +2167,147 @@
       "norm_label": ".set_type()"
     },
     {
-      "label": "App.tsx",
+      "label": "ProductLens.tsx",
       "file_type": "code",
-      "source_file": "src/App.tsx",
+      "source_file": "src/components/ProductLens.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "src_app",
+      "id": "src_components_productlens",
       "community": 11,
-      "community_name": "App.tsx",
-      "norm_label": "app.tsx"
+      "community_name": "portfolio.ts",
+      "norm_label": "productlens.tsx"
     },
     {
-      "label": "CharacterModel",
+      "label": "ProductManagement.tsx",
       "file_type": "code",
-      "source_file": "src/App.tsx",
-      "source_location": "L4",
+      "source_file": "src/components/ProductManagement.tsx",
+      "source_location": "L1",
       "_origin": "ast",
-      "id": "src_app_charactermodel",
+      "id": "src_components_productmanagement",
       "community": 11,
-      "community_name": "App.tsx",
-      "norm_label": "charactermodel"
+      "community_name": "portfolio.ts",
+      "norm_label": "productmanagement.tsx"
     },
     {
-      "label": "MainContainer",
+      "label": "Projects.tsx",
       "file_type": "code",
-      "source_file": "src/App.tsx",
+      "source_file": "src/components/Projects.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_components_projects",
+      "community": 11,
+      "community_name": "portfolio.ts",
+      "norm_label": "projects.tsx"
+    },
+    {
+      "label": "TECH_ICONS",
+      "file_type": "code",
+      "source_file": "src/components/Projects.tsx",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "src_components_projects_tech_icons",
+      "community": 11,
+      "community_name": "portfolio.ts",
+      "norm_label": "tech_icons"
+    },
+    {
+      "label": "ProductManagement.test.tsx",
+      "file_type": "code",
+      "source_file": "src/components/__tests__/ProductManagement.test.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_components_tests_productmanagement_test",
+      "community": 11,
+      "community_name": "portfolio.ts",
+      "norm_label": "productmanagement.test.tsx"
+    },
+    {
+      "label": "Projects.test.tsx",
+      "file_type": "code",
+      "source_file": "src/components/__tests__/Projects.test.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_components_tests_projects_test",
+      "community": 11,
+      "community_name": "portfolio.ts",
+      "norm_label": "projects.test.tsx"
+    },
+    {
+      "label": "lens.ts",
+      "file_type": "code",
+      "source_file": "src/data/lens.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_data_lens",
+      "community": 11,
+      "community_name": "portfolio.ts",
+      "norm_label": "lens.ts"
+    },
+    {
+      "label": "productManagement.ts",
+      "file_type": "code",
+      "source_file": "src/data/productManagement.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_data_productmanagement",
+      "community": 11,
+      "community_name": "portfolio.ts",
+      "norm_label": "productmanagement.ts"
+    },
+    {
+      "label": "CASE_STUDIES",
+      "file_type": "code",
+      "source_file": "src/data/productManagement.ts",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "src_app_maincontainer",
+      "id": "src_data_productmanagement_case_studies",
       "community": 11,
-      "community_name": "App.tsx",
-      "norm_label": "maincontainer"
+      "community_name": "portfolio.ts",
+      "norm_label": "case_studies"
     },
     {
-      "label": "index.tsx",
+      "label": "PM_HUB",
       "file_type": "code",
-      "source_file": "src/components/Character/index.tsx",
+      "source_file": "src/data/productManagement.ts",
+      "source_location": "L42",
+      "_origin": "ast",
+      "id": "src_data_productmanagement_pm_hub",
+      "community": 11,
+      "community_name": "portfolio.ts",
+      "norm_label": "pm_hub"
+    },
+    {
+      "label": "projects.ts",
+      "file_type": "code",
+      "source_file": "src/data/projects.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "src_components_character_index",
+      "id": "src_data_projects",
       "community": 11,
-      "community_name": "App.tsx",
-      "norm_label": "index.tsx"
+      "community_name": "portfolio.ts",
+      "norm_label": "projects.ts"
     },
     {
-      "label": "Loading.tsx",
+      "label": "PROJECTS",
       "file_type": "code",
-      "source_file": "src/components/Loading.tsx",
+      "source_file": "src/data/projects.ts",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "src_data_projects_projects",
+      "community": 11,
+      "community_name": "portfolio.ts",
+      "norm_label": "projects"
+    },
+    {
+      "label": "portfolio.ts",
+      "file_type": "code",
+      "source_file": "src/types/portfolio.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "src_components_loading",
+      "id": "src_types_portfolio",
       "community": 11,
-      "community_name": "App.tsx",
-      "norm_label": "loading.tsx"
-    },
-    {
-      "label": "initialFX.ts",
-      "file_type": "code",
-      "source_file": "src/components/utils/initialFX.ts",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_components_utils_initialfx",
-      "community": 11,
-      "community_name": "App.tsx",
-      "norm_label": "initialfx.ts"
-    },
-    {
-      "label": "LoadingProvider.tsx",
-      "file_type": "code",
-      "source_file": "src/context/LoadingProvider.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_context_loadingprovider",
-      "community": 11,
-      "community_name": "App.tsx",
-      "norm_label": "loadingprovider.tsx"
-    },
-    {
-      "label": "LoadingContext",
-      "file_type": "code",
-      "source_file": "src/context/LoadingProvider.tsx",
-      "source_location": "L16",
-      "_origin": "ast",
-      "id": "src_context_loadingprovider_loadingcontext",
-      "community": 11,
-      "community_name": "App.tsx",
-      "norm_label": "loadingcontext"
-    },
-    {
-      "label": "main.tsx",
-      "file_type": "code",
-      "source_file": "src/main.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_main",
-      "community": 11,
-      "community_name": "App.tsx",
-      "norm_label": "main.tsx"
+      "community_name": "portfolio.ts",
+      "norm_label": "portfolio.ts"
     },
     {
       "label": ".impeccable.md",
@@ -2188,83 +2451,6 @@
       "community": 12,
       "community_name": "Component Patterns & Tokens (execution contract \u2014 all agents follow verbatim)",
       "norm_label": "users"
-    },
-    {
-      "label": "TechStack",
-      "file_type": "code",
-      "source_file": "src/components/MainContainer.tsx",
-      "source_location": "L14",
-      "_origin": "ast",
-      "id": "src_components_maincontainer_techstack",
-      "community": 14,
-      "community_name": "TechStack.tsx",
-      "norm_label": "techstack"
-    },
-    {
-      "label": "TechStack.tsx",
-      "file_type": "code",
-      "source_file": "src/components/TechStack.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_components_techstack",
-      "community": 14,
-      "community_name": "TechStack.tsx",
-      "norm_label": "techstack.tsx"
-    },
-    {
-      "label": "imageUrls",
-      "file_type": "code",
-      "source_file": "src/components/TechStack.tsx",
-      "source_location": "L15",
-      "_origin": "ast",
-      "id": "src_components_techstack_imageurls",
-      "community": 14,
-      "community_name": "TechStack.tsx",
-      "norm_label": "imageurls"
-    },
-    {
-      "label": "sphereGeometry",
-      "file_type": "code",
-      "source_file": "src/components/TechStack.tsx",
-      "source_location": "L37",
-      "_origin": "ast",
-      "id": "src_components_techstack_spheregeometry",
-      "community": 14,
-      "community_name": "TechStack.tsx",
-      "norm_label": "spheregeometry"
-    },
-    {
-      "label": "spheres",
-      "file_type": "code",
-      "source_file": "src/components/TechStack.tsx",
-      "source_location": "L39",
-      "_origin": "ast",
-      "id": "src_components_techstack_spheres",
-      "community": 14,
-      "community_name": "TechStack.tsx",
-      "norm_label": "spheres"
-    },
-    {
-      "label": "textureLoader",
-      "file_type": "code",
-      "source_file": "src/components/TechStack.tsx",
-      "source_location": "L14",
-      "_origin": "ast",
-      "id": "src_components_techstack_textureloader",
-      "community": 14,
-      "community_name": "TechStack.tsx",
-      "norm_label": "textureloader"
-    },
-    {
-      "label": "textures",
-      "file_type": "code",
-      "source_file": "src/components/TechStack.tsx",
-      "source_location": "L35",
-      "_origin": "ast",
-      "id": "src_components_techstack_textures",
-      "community": 14,
-      "community_name": "TechStack.tsx",
-      "norm_label": "textures"
     },
     {
       "label": "package.json",
@@ -3180,6 +3366,50 @@
       "norm_label": "draco_decoder.js"
     },
     {
+      "label": "App.tsx",
+      "file_type": "code",
+      "source_file": "src/App.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_app",
+      "community": 6,
+      "community_name": "Scene.tsx",
+      "norm_label": "app.tsx"
+    },
+    {
+      "label": "CharacterModel",
+      "file_type": "code",
+      "source_file": "src/App.tsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "src_app_charactermodel",
+      "community": 6,
+      "community_name": "Scene.tsx",
+      "norm_label": "charactermodel"
+    },
+    {
+      "label": "MainContainer",
+      "file_type": "code",
+      "source_file": "src/App.tsx",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "src_app_maincontainer",
+      "community": 6,
+      "community_name": "Scene.tsx",
+      "norm_label": "maincontainer"
+    },
+    {
+      "label": "index.tsx",
+      "file_type": "code",
+      "source_file": "src/components/Character/index.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_components_character_index",
+      "community": 6,
+      "community_name": "Scene.tsx",
+      "norm_label": "index.tsx"
+    },
+    {
       "label": "Scene.tsx",
       "file_type": "code",
       "source_file": "src/components/Character/Scene.tsx",
@@ -3257,6 +3487,17 @@
       "norm_label": "resizeutils.ts"
     },
     {
+      "label": "Loading.tsx",
+      "file_type": "code",
+      "source_file": "src/components/Loading.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_components_loading",
+      "community": 6,
+      "community_name": "Scene.tsx",
+      "norm_label": "loading.tsx"
+    },
+    {
       "label": "GsapScroll.ts",
       "file_type": "code",
       "source_file": "src/components/utils/GsapScroll.ts",
@@ -3266,6 +3507,39 @@
       "community": 6,
       "community_name": "Scene.tsx",
       "norm_label": "gsapscroll.ts"
+    },
+    {
+      "label": "initialFX.ts",
+      "file_type": "code",
+      "source_file": "src/components/utils/initialFX.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_components_utils_initialfx",
+      "community": 6,
+      "community_name": "Scene.tsx",
+      "norm_label": "initialfx.ts"
+    },
+    {
+      "label": "LoadingProvider.tsx",
+      "file_type": "code",
+      "source_file": "src/context/LoadingProvider.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_context_loadingprovider",
+      "community": 6,
+      "community_name": "Scene.tsx",
+      "norm_label": "loadingprovider.tsx"
+    },
+    {
+      "label": "LoadingContext",
+      "file_type": "code",
+      "source_file": "src/context/LoadingProvider.tsx",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "src_context_loadingprovider_loadingcontext",
+      "community": 6,
+      "community_name": "Scene.tsx",
+      "norm_label": "loadingcontext"
     },
     {
       "label": "boneData.ts",
@@ -3299,6 +3573,17 @@
       "community": 6,
       "community_name": "Scene.tsx",
       "norm_label": "typingbonenames"
+    },
+    {
+      "label": "main.tsx",
+      "file_type": "code",
+      "source_file": "src/main.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_main",
+      "community": 6,
+      "community_name": "Scene.tsx",
+      "norm_label": "main.tsx"
     },
     {
       "label": "tsconfig.app.json",
@@ -3752,8 +4037,8 @@
       "community": 4,
       "norm_label": "neil baksi profile photo",
       "_origin": "semantic",
-      "id": "about_profile_photo",
-      "community_name": "Neil Baksi Profile Photo"
+      "community_name": "Neil Baksi Profile Photo",
+      "id": "about_profile_photo"
     },
     {
       "label": "ESLint",
@@ -3767,8 +4052,8 @@
       "community": 1,
       "norm_label": "eslint",
       "_origin": "semantic",
-      "id": "readme_eslint",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "readme_eslint"
     },
     {
       "label": "eslint-plugin-react-dom",
@@ -3782,8 +4067,8 @@
       "community": 1,
       "norm_label": "eslint-plugin-react-dom",
       "_origin": "semantic",
-      "id": "readme_eslint_plugin_react_dom",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "readme_eslint_plugin_react_dom"
     },
     {
       "label": "eslint-plugin-react-x",
@@ -3797,8 +4082,8 @@
       "community": 1,
       "norm_label": "eslint-plugin-react-x",
       "_origin": "semantic",
-      "id": "readme_eslint_plugin_react_x",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "readme_eslint_plugin_react_x"
     },
     {
       "label": "Hot Module Replacement (HMR)",
@@ -3812,8 +4097,8 @@
       "community": 1,
       "norm_label": "hot module replacement (hmr)",
       "_origin": "semantic",
-      "id": "readme_hmr",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "readme_hmr"
     },
     {
       "label": "Oxc JavaScript Toolchain",
@@ -3827,8 +4112,8 @@
       "community": 1,
       "norm_label": "oxc javascript toolchain",
       "_origin": "semantic",
-      "id": "readme_oxc",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "readme_oxc"
     },
     {
       "label": "@vitejs/plugin-react (Oxc)",
@@ -3842,8 +4127,8 @@
       "community": 1,
       "norm_label": "@vitejs/plugin-react (oxc)",
       "_origin": "semantic",
-      "id": "readme_plugin_react",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "readme_plugin_react"
     },
     {
       "label": "@vitejs/plugin-react-swc (SWC)",
@@ -3857,8 +4142,8 @@
       "community": 1,
       "norm_label": "@vitejs/plugin-react-swc (swc)",
       "_origin": "semantic",
-      "id": "readme_plugin_react_swc",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "readme_plugin_react_swc"
     },
     {
       "label": "Portfolio README - React + TypeScript + Vite Template",
@@ -3872,8 +4157,8 @@
       "community": 1,
       "norm_label": "portfolio readme - react + typescript + vite template",
       "_origin": "semantic",
-      "id": "readme_portfolio",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "readme_portfolio"
     },
     {
       "label": "React",
@@ -3887,8 +4172,8 @@
       "community": 1,
       "norm_label": "react",
       "_origin": "semantic",
-      "id": "readme_react",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "readme_react"
     },
     {
       "label": "React Compiler",
@@ -3902,8 +4187,8 @@
       "community": 1,
       "norm_label": "react compiler",
       "_origin": "semantic",
-      "id": "readme_react_compiler",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "readme_react_compiler"
     },
     {
       "label": "Rationale: React Compiler disabled due to dev/build performance impact",
@@ -3917,8 +4202,8 @@
       "community": 1,
       "norm_label": "rationale: react compiler disabled due to dev/build performance impact",
       "_origin": "semantic",
-      "id": "readme_react_compiler_rationale",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "readme_react_compiler_rationale"
     },
     {
       "label": "SWC Compiler",
@@ -3932,8 +4217,8 @@
       "community": 1,
       "norm_label": "swc compiler",
       "_origin": "semantic",
-      "id": "readme_swc",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "readme_swc"
     },
     {
       "label": "tsconfig.app.json",
@@ -3947,8 +4232,8 @@
       "community": 1,
       "norm_label": "tsconfig.app.json",
       "_origin": "semantic",
-      "id": "readme_tsconfig_app",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "readme_tsconfig_app"
     },
     {
       "label": "tsconfig.node.json",
@@ -3962,8 +4247,8 @@
       "community": 1,
       "norm_label": "tsconfig.node.json",
       "_origin": "semantic",
-      "id": "readme_tsconfig_node",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "readme_tsconfig_node"
     },
     {
       "label": "tseslint.configs.recommendedTypeChecked",
@@ -3977,8 +4262,8 @@
       "community": 1,
       "norm_label": "tseslint.configs.recommendedtypechecked",
       "_origin": "semantic",
-      "id": "readme_tseslint_recommended_type_checked",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "readme_tseslint_recommended_type_checked"
     },
     {
       "label": "tseslint.configs.strictTypeChecked",
@@ -3992,8 +4277,8 @@
       "community": 1,
       "norm_label": "tseslint.configs.stricttypechecked",
       "_origin": "semantic",
-      "id": "readme_tseslint_strict_type_checked",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "readme_tseslint_strict_type_checked"
     },
     {
       "label": "tseslint.configs.stylisticTypeChecked",
@@ -4007,8 +4292,8 @@
       "community": 1,
       "norm_label": "tseslint.configs.stylistictypechecked",
       "_origin": "semantic",
-      "id": "readme_tseslint_stylistic_type_checked",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "readme_tseslint_stylistic_type_checked"
     },
     {
       "label": "TypeScript",
@@ -4022,8 +4307,8 @@
       "community": 1,
       "norm_label": "typescript",
       "_origin": "semantic",
-      "id": "readme_typescript",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "readme_typescript"
     },
     {
       "label": "Vite",
@@ -4037,8 +4322,8 @@
       "community": 1,
       "norm_label": "vite",
       "_origin": "semantic",
-      "id": "readme_vite",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "readme_vite"
     },
     {
       "label": "Portfolio Favicon - Lightning Bolt / Zap Icon (Purple Gradient)",
@@ -4052,8 +4337,8 @@
       "community": 1,
       "norm_label": "portfolio favicon - lightning bolt / zap icon (purple gradient)",
       "_origin": "semantic",
-      "id": "public_favicon_svg",
-      "community_name": "Portfolio README - React + TypeScript + Vite Template"
+      "community_name": "Portfolio README - React + TypeScript + Vite Template",
+      "id": "public_favicon_svg"
     },
     {
       "label": "Orrdr eCommerce Platform Landing Page UI",
@@ -4067,8 +4352,8 @@
       "community": 4,
       "norm_label": "orrdr ecommerce platform landing page ui",
       "_origin": "semantic",
-      "id": "public_images_orrdr_screenshot",
-      "community_name": "Neil Baksi Profile Photo"
+      "community_name": "Neil Baksi Profile Photo",
+      "id": "public_images_orrdr_screenshot"
     },
     {
       "label": "MarketNow Real Estate Payment App UI",
@@ -4082,8 +4367,8 @@
       "community": 4,
       "norm_label": "marketnow real estate payment app ui",
       "_origin": "semantic",
-      "id": "src_assets_marketnow_screenshot",
-      "community_name": "Neil Baksi Profile Photo"
+      "community_name": "Neil Baksi Profile Photo",
+      "id": "src_assets_marketnow_screenshot"
     },
     {
       "label": "Optus Brand Logo",
@@ -4097,8 +4382,8 @@
       "community": 4,
       "norm_label": "optus brand logo",
       "_origin": "semantic",
-      "id": "src_assets_optus_logo",
-      "community_name": "Neil Baksi Profile Photo"
+      "community_name": "Neil Baksi Profile Photo",
+      "id": "src_assets_optus_logo"
     },
     {
       "label": "Shimmer Bazaar Brand Logo",
@@ -4112,8 +4397,8 @@
       "community": 4,
       "norm_label": "shimmer bazaar brand logo",
       "_origin": "semantic",
-      "id": "src_assets_shimmerbazaar_logo",
-      "community_name": "Neil Baksi Profile Photo"
+      "community_name": "Neil Baksi Profile Photo",
+      "id": "src_assets_shimmerbazaar_logo"
     },
     {
       "label": "Buy Now Pay Later Mobile App UI (Stack)",
@@ -4127,8 +4412,8 @@
       "community": 4,
       "norm_label": "buy now pay later mobile app ui (stack)",
       "_origin": "semantic",
-      "id": "src_assets_stack_screenshot",
-      "community_name": "Neil Baksi Profile Photo"
+      "community_name": "Neil Baksi Profile Photo",
+      "id": "src_assets_stack_screenshot"
     }
   ],
   "links": [
@@ -5193,7 +5478,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/components/MainContainer.tsx",
-      "source_location": "L23",
+      "source_location": "L24",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_components_maincontainer_maincontainer",
@@ -5365,7 +5650,7 @@
       "deferred": true,
       "confidence": "EXTRACTED",
       "source_file": "src/components/MainContainer.tsx",
-      "source_location": "L14",
+      "source_location": "L15",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_components_maincontainer_techstack",
@@ -6037,7 +6322,31 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/components/MainContainer.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_maincontainer",
+      "target": "src_components_productmanagement_productmanagement",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/MainContainer.tsx",
       "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_maincontainer",
+      "target": "src_components_projects_projects",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/MainContainer.tsx",
+      "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_components_maincontainer",
@@ -6156,12 +6465,168 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "src/components/ProductLens.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_productlens",
+      "target": "src_data_lens_visiblelens",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ProductLens.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_productlens",
+      "target": "src_types_portfolio_productlens",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ProductManagement.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_productmanagement",
+      "target": "src_data_productmanagement_case_studies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ProductManagement.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_productmanagement",
+      "target": "src_data_productmanagement_pm_hub",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Projects.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_projects",
+      "target": "src_data_projects_projects",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Projects.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_projects",
+      "target": "src_components_productlens_productlens",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "src/components/SocialIcons.tsx",
       "source_location": "L10",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_components_socialicons",
       "target": "src_components_hoverlinks_hoverlinks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/__tests__/ProductManagement.test.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_tests_productmanagement_test",
+      "target": "src_components_productmanagement_productmanagement",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/__tests__/ProductManagement.test.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_tests_productmanagement_test",
+      "target": "src_data_productmanagement_case_studies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/__tests__/Projects.test.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_tests_projects_test",
+      "target": "src_components_projects_projects",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/__tests__/Projects.test.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_tests_projects_test",
+      "target": "src_data_projects_projects",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/__tests__/Projects.test.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_tests_projects_test",
+      "target": "src_data_lens_visible",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/__tests__/Projects.test.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_tests_projects_test",
+      "target": "src_data_lens_visiblelens",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/__tests__/Projects.test.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_tests_projects_test",
+      "target": "src_types_portfolio_productlens",
       "confidence_score": 1.0
     },
     {
@@ -6186,6 +6651,78 @@
       "_origin": "ast",
       "source": "src_context_loadingprovider",
       "target": "src_components_loading_loading",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/lens.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_data_lens",
+      "target": "src_types_portfolio_decision",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/lens.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_data_lens",
+      "target": "src_types_portfolio_lensitem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/lens.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_data_lens",
+      "target": "src_types_portfolio_productlens",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/productManagement.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_data_productmanagement",
+      "target": "src_types_portfolio_casestudycard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/projects.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_data_projects",
+      "target": "src_types_portfolio_project",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/projects.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_data_projects",
+      "target": "src_types_portfolio_source",
       "confidence_score": 1.0
     },
     {
@@ -6389,7 +6926,7 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_components_maincontainer",
-      "target": "src_components_projects",
+      "target": "src_components_productmanagement",
       "confidence_score": 1.0
     },
     {
@@ -6398,6 +6935,18 @@
       "confidence": "EXTRACTED",
       "source_file": "src/components/MainContainer.tsx",
       "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_maincontainer",
+      "target": "src_components_projects",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/MainContainer.tsx",
+      "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_components_maincontainer",
@@ -6516,12 +7065,144 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "src/components/ProductLens.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_productlens",
+      "target": "src_data_lens",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ProductLens.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_productlens",
+      "target": "src_types_portfolio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ProductManagement.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_productmanagement",
+      "target": "src_data_productmanagement",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Projects.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_projects",
+      "target": "src_data_projects",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Projects.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_projects",
+      "target": "src_components_productlens",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "src/components/SocialIcons.tsx",
       "source_location": "L10",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_components_socialicons",
       "target": "src_components_hoverlinks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/__tests__/ProductManagement.test.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_tests_productmanagement_test",
+      "target": "src_components_productmanagement",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/__tests__/ProductManagement.test.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_tests_productmanagement_test",
+      "target": "src_data_productmanagement",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/__tests__/Projects.test.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_tests_projects_test",
+      "target": "src_components_projects",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/__tests__/Projects.test.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_tests_projects_test",
+      "target": "src_data_projects",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/__tests__/Projects.test.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_tests_projects_test",
+      "target": "src_data_lens",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/__tests__/Projects.test.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_tests_projects_test",
+      "target": "src_types_portfolio",
       "confidence_score": 1.0
     },
     {
@@ -6546,6 +7227,42 @@
       "_origin": "ast",
       "source": "src_components_utils_initialfx",
       "target": "src_components_navbar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/lens.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_data_lens",
+      "target": "src_types_portfolio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/productManagement.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_data_productmanagement",
+      "target": "src_types_portfolio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/projects.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_data_projects",
+      "target": "src_types_portfolio",
       "confidence_score": 1.0
     },
     {
@@ -8335,7 +9052,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/components/MainContainer.tsx",
-      "source_location": "L14",
+      "source_location": "L15",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_components_maincontainer",
@@ -8346,7 +9063,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/components/MainContainer.tsx",
-      "source_location": "L16",
+      "source_location": "L17",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_components_maincontainer",
@@ -8367,8 +9084,30 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "src/components/ProductLens.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_productlens",
+      "target": "src_components_productlens_productlens",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ProductManagement.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_productmanagement",
+      "target": "src_components_productmanagement_productmanagement",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "src/components/Projects.tsx",
-      "source_location": "L13",
+      "source_location": "L15",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_components_projects",
@@ -8379,18 +9118,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/components/Projects.tsx",
-      "source_location": "L22",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_components_projects",
-      "target": "src_components_projects_project",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/Projects.tsx",
-      "source_location": "L76",
+      "source_location": "L24",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_components_projects",
@@ -8516,6 +9244,17 @@
       "_origin": "ast",
       "source": "src_components_techstack",
       "target": "src_components_techstack_spheregeo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/__tests__/Projects.test.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_components_tests_projects_test",
+      "target": "src_components_tests_projects_test_item",
       "confidence_score": 1.0
     },
     {
@@ -8719,6 +9458,72 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "src/data/lens.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_data_lens",
+      "target": "src_data_lens_visiblelens",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/lens.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_data_lens",
+      "target": "src_data_lens_visible",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/productManagement.ts",
+      "source_location": "L42",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_data_productmanagement",
+      "target": "src_data_productmanagement_pm_hub",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/productManagement.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_data_productmanagement",
+      "target": "src_data_productmanagement_case_studies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/projects.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_data_projects",
+      "target": "src_data_projects_claudea",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/projects.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_data_projects",
+      "target": "src_data_projects_projects",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "src/types/gsap-splittext.d.ts",
       "source_location": "L1",
       "weight": 1.0,
@@ -8747,6 +9552,94 @@
       "_origin": "ast",
       "source": "src_types_gsap_splittext_d",
       "target": "src_types_gsap_splittext_d_splittext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/types/portfolio.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_types_portfolio",
+      "target": "src_types_portfolio_decision",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/types/portfolio.ts",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_types_portfolio",
+      "target": "src_types_portfolio_productlens",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/types/portfolio.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_types_portfolio",
+      "target": "src_types_portfolio_confidence",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/types/portfolio.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_types_portfolio",
+      "target": "src_types_portfolio_project",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/types/portfolio.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_types_portfolio",
+      "target": "src_types_portfolio_sourcekind",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/types/portfolio.ts",
+      "source_location": "L30",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_types_portfolio",
+      "target": "src_types_portfolio_casestudycard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/types/portfolio.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_types_portfolio",
+      "target": "src_types_portfolio_source",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/types/portfolio.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_types_portfolio",
+      "target": "src_types_portfolio_lensitem",
       "confidence_score": 1.0
     },
     {
@@ -9259,6 +10152,18 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "indirect_call",
+      "context": "argument",
+      "confidence": "INFERRED",
+      "source_file": "src/data/lens.ts",
+      "source_location": "L23",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_data_lens_visiblelens",
+      "target": "src_data_lens_visible",
+      "confidence_score": 0.5
+    },
+    {
       "relation": "conceptually_related_to",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
@@ -9634,5 +10539,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "cd59a79a3dc097d8ab370afedadc70d4d21c3b56"
+  "built_at_commit": "db43eff549617df0ee608142f28c544831d0a33d"
 }

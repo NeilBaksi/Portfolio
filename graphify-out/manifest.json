@@ -45,8 +45,8 @@
     "semantic_hash": ""
   },
   "src/components/Projects.tsx": {
-    "mtime": 1788132209.3125103,
-    "ast_hash": "3a5f0ae11e830e5025e53c65a5e75b39",
+    "mtime": 1792727885.4542325,
+    "ast_hash": "6681311b0e18745c4e85398ca2ee9ed4",
     "semantic_hash": ""
   },
   "src/components/TechStack.tsx": {
@@ -55,8 +55,8 @@
     "semantic_hash": ""
   },
   "src/components/Navbar.tsx": {
-    "mtime": 1786073559.5226836,
-    "ast_hash": "cd86b11ba807f20516eedb62e25f2de1",
+    "mtime": 1792727912.320305,
+    "ast_hash": "0831fd90fd6b76549a476f1def53a144",
     "semantic_hash": ""
   },
   "src/components/Work.tsx": {
@@ -70,8 +70,8 @@
     "semantic_hash": ""
   },
   "src/components/MainContainer.tsx": {
-    "mtime": 1786073559.5268085,
-    "ast_hash": "726ceb9b7af5841ea9d11b090c8c9ac8",
+    "mtime": 1792727912.3199944,
+    "ast_hash": "6a37a837ba26360a9181e8a929fc33fb",
     "semantic_hash": ""
   },
   "src/components/Contact.tsx": {
@@ -185,8 +185,8 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1786078067.7856483,
-    "ast_hash": "7c708c3f97b0a144a4e779982fb7bfb0",
+    "mtime": 1790773942.637179,
+    "ast_hash": "5ce30c5455f8addae62529a26f072c6c",
     "semantic_hash": ""
   },
   "README.md": {
@@ -400,13 +400,53 @@
     "semantic_hash": ""
   },
   "public/llms.txt": {
-    "mtime": 1786078108.7053013,
-    "ast_hash": "db712a91ba53602b7687ebfdef6a0820",
+    "mtime": 1792727931.6059802,
+    "ast_hash": "e6e7bffd26b3883367a943ab91dbfe7c",
     "semantic_hash": ""
   },
   "public/robots.txt": {
     "mtime": 1786078077.5631943,
     "ast_hash": "97ccf5ad388fd500ca0139890de84db0",
+    "semantic_hash": ""
+  },
+  "src/components/ProductLens.tsx": {
+    "mtime": 1792727885.429271,
+    "ast_hash": "261087b307a1ddcddc538ef652a5c572",
+    "semantic_hash": ""
+  },
+  "src/components/ProductManagement.tsx": {
+    "mtime": 1792727912.2865398,
+    "ast_hash": "55f209b0cb2f433cc43019a1258fa8a4",
+    "semantic_hash": ""
+  },
+  "src/components/__tests__/ProductManagement.test.tsx": {
+    "mtime": 1792727931.6138442,
+    "ast_hash": "d858b1dbab452000729077f02e6fac57",
+    "semantic_hash": ""
+  },
+  "src/components/__tests__/Projects.test.tsx": {
+    "mtime": 1792727931.61712,
+    "ast_hash": "880b9449b9b8e0af8ba52cc0d2ad5f16",
+    "semantic_hash": ""
+  },
+  "src/data/lens.ts": {
+    "mtime": 1792727821.622889,
+    "ast_hash": "309637e92c9e2412ccae35aba9029fec",
+    "semantic_hash": ""
+  },
+  "src/data/productManagement.ts": {
+    "mtime": 1792728052.6170654,
+    "ast_hash": "c9a27b54404151c3fd9df0f0a184e52a",
+    "semantic_hash": ""
+  },
+  "src/data/projects.ts": {
+    "mtime": 1792728052.6167119,
+    "ast_hash": "08a2b9ddd2b222f94fa21b825f1184c3",
+    "semantic_hash": ""
+  },
+  "src/types/portfolio.ts": {
+    "mtime": 1792727821.6200075,
+    "ast_hash": "715039acfc99840e5aa07833901ef70d",
     "semantic_hash": ""
   }
 }

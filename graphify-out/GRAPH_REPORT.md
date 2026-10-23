@@ -1,16 +1,16 @@
-# Graph Report - Portfolio  (2026-08-31)
+# Graph Report - Portfolio  (2026-10-23)
 
 ## Corpus Check
-- 45 files · ~96,366 words
+- 53 files · ~99,210 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 353 nodes · 482 edges · 27 communities (24 shown, 3 thin omitted)
-- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 12 edges (avg confidence: 0.77)
+- 377 nodes · 535 edges · 26 communities (23 shown, 3 thin omitted)
+- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 13 edges (avg confidence: 0.75)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `cd59a79a`
+- Built from commit: `db43eff5`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -26,10 +26,9 @@
 - getCache
 - compilerOptions
 - ExceptionInfo
-- App.tsx
+- portfolio.ts
 - Component Patterns & Tokens (execution contract — all agents follow verbatim)
 - createWasm
-- TechStack.tsx
 - package.json
 - ma
 - callRuntimeCallbacks
@@ -65,11 +64,11 @@
 ## Import Cycles
 - None detected.
 
-## Communities (27 total, 3 thin omitted)
+## Communities (26 total, 3 thin omitted)
 
 ### Community 0 - "MainContainer.tsx"
-Cohesion: 0.09
-Nodes (20): About(), Career(), Contact(), Cursor(), HoverLinks(), Landing(), MainContainer(), Navbar() (+12 more)
+Cohesion: 0.07
+Nodes (25): About(), Career(), Contact(), Cursor(), HoverLinks(), Landing(), MainContainer(), TechStack (+17 more)
 
 ### Community 1 - "Portfolio README - React + TypeScript + Vite Template"
 Cohesion: 0.14
@@ -92,8 +91,8 @@ Cohesion: 0.09
 Nodes (10): castObject(), emscripten_realloc_buffer(), _emscripten_resize_heap(), ensureString(), getHeapMax(), intArrayFromString(), lengthBytesUTF8(), stringToUTF8Array() (+2 more)
 
 ### Community 6 - "Scene.tsx"
-Cohesion: 0.17
-Nodes (18): Scene(), createBoneAction(), filterAnimationTracks(), setAnimations(), setCharacter(), decryptFile(), generateAESKey(), setLighting() (+10 more)
+Cohesion: 0.10
+Nodes (28): App(), CharacterModel, MainContainer, Scene(), createBoneAction(), filterAnimationTracks(), setAnimations(), setCharacter() (+20 more)
 
 ### Community 7 - "compilerOptions"
 Cohesion: 0.09
@@ -107,9 +106,9 @@ Nodes (20): AttributeOctahedronTransform(), AttributeQuantizationTransform(), At
 Cohesion: 0.11
 Nodes (17): ES2023, vite.config.ts, compilerOptions, allowImportingTsExtensions, isolatedModules, lib, module, moduleDetection (+9 more)
 
-### Community 11 - "App.tsx"
-Cohesion: 0.18
-Nodes (10): App(), CharacterModel, MainContainer, Loading(), initialFX(), LoopText(), LoadingContext, LoadingProvider() (+2 more)
+### Community 11 - "portfolio.ts"
+Cohesion: 0.14
+Nodes (17): ProductLens(), ProductManagement(), Projects(), TECH_ICONS, visible(), VisibleLens, CASE_STUDIES, PM_HUB (+9 more)
 
 ### Community 12 - "Component Patterns & Tokens (execution contract — all agents follow verbatim)"
 Cohesion: 0.15
@@ -118,10 +117,6 @@ Nodes (12): Aesthetic Direction, Banned (AI tells) — reaffirmed for this proje
 ### Community 13 - "createWasm"
 Cohesion: 0.21
 Nodes (12): abort(), addOnInit(), addRunDependency(), assert(), createWasm(), getBinary(), getBinaryPromise(), intArrayFromBase64() (+4 more)
-
-### Community 14 - "TechStack.tsx"
-Cohesion: 0.17
-Nodes (8): TechStack, imageUrls, PointerProps, sphereGeometry, SphereProps, spheres, textureLoader, textures
 
 ### Community 15 - "package.json"
 Cohesion: 0.18
@@ -152,15 +147,15 @@ Nodes (4): _fd_write(), printChar(), UTF8ArrayToString(), UTF8ToString()
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `dependencies` connect `dependencies` to `package.json`?**
-  _High betweenness centrality (0.024) - this node is a cross-community bridge._
+  _High betweenness centrality (0.021) - this node is a cross-community bridge._
 - **Why does `devDependencies` connect `devDependencies` to `package.json`?**
-  _High betweenness centrality (0.024) - this node is a cross-community bridge._
+  _High betweenness centrality (0.021) - this node is a cross-community bridge._
 - **Why does `ExceptionInfo()` connect `ExceptionInfo` to `draco_decoder.js`?**
-  _High betweenness centrality (0.020) - this node is a cross-community bridge._
+  _High betweenness centrality (0.018) - this node is a cross-community bridge._
 - **What connects `name`, `private`, `version` to the rest of the system?**
   _109 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `MainContainer.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.0873440285204991 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06736353077816493 - nodes in this community are weakly interconnected._
 - **Should `Portfolio README - React + TypeScript + Vite Template` be split into smaller, more focused modules?**
   _Cohesion score 0.1368421052631579 - nodes in this community are weakly interconnected._
 - **Should `devDependencies` be split into smaller, more focused modules?**
