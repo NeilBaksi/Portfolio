@@ -8,6 +8,8 @@ import {
   SiSupabase,
   SiJavascript,
 } from "react-icons/si";
+import { PROJECTS } from "../data/projects";
+import ProductLens from "./ProductLens";
 import "./styles/Projects.css";
 
 const TECH_ICONS: Record<string, { Icon: IconType; color: string }> = {
@@ -19,60 +21,6 @@ const TECH_ICONS: Record<string, { Icon: IconType; color: string }> = {
   JavaScript: { Icon: SiJavascript, color: "#f7df1e" },
 };
 
-type Project = {
-  title: string;
-  category: string;
-  tools: string[];
-  href: string;
-  wip?: boolean;
-};
-
-const PROJECTS: Project[] = [
-  {
-    title: "AI-Native Marketing",
-    category: "Handbook · Kellogg MBA Course",
-    tools: ["React", "TypeScript", "Tailwind", "Vite"],
-    href: "https://neilbaksi.github.io/AI-Native-Marketing/",
-  },
-  {
-    title: "Five Days of Product",
-    category: "Course · Product Management",
-    tools: ["React", "TypeScript", "Tailwind", "Vite"],
-    href: "https://neilbaksi.github.io/five-days-of-product/",
-  },
-  {
-    title: "Finnder",
-    category: "Side Project · Restaurant Picker",
-    tools: ["React", "TypeScript", "Tailwind", "Vite"],
-    href: "https://neilbaksi.github.io/finnder/",
-  },
-  {
-    title: "Vow",
-    category: "Side Project · Web App",
-    tools: ["React", "TypeScript", "Supabase", "Vite"],
-    href: "https://vow-app-two.vercel.app/",
-    wip: true,
-  },
-  {
-    title: "Prompt Starter Pack",
-    category: "Side Project · Prompt Toolkit",
-    tools: ["React", "TypeScript", "Tailwind"],
-    href: "https://neilbaksi.github.io/prompt-toolkit/",
-  },
-  {
-    title: "Wordle",
-    category: "Side Project · Word Game",
-    tools: ["React", "TypeScript", "Vite"],
-    href: "https://wordle-baksi.vercel.app/",
-  },
-  {
-    title: "Linktree",
-    category: "Side Project · Personal Links",
-    tools: ["React", "TypeScript", "Tailwind", "Vite"],
-    href: "https://neilbaksi.github.io/linktree/",
-  },
-];
-
 const Projects = () => (
   <section className="projects projects-section" id="projects">
     <div className="projects-container section-container">
@@ -80,6 +28,11 @@ const Projects = () => (
         <h2 className="projects__title">
           My <span>Projects</span>
         </h2>
+        <p className="projects__intro">
+          I built these with an engineer's head on. Each one now has a short
+          product read, written after my MBA from the commit history and
+          READMEs. Where I can't show why I made a call, I've left it out.
+        </p>
       </header>
 
       <ul className="projects__grid" role="list">
@@ -90,23 +43,25 @@ const Projects = () => (
             .map((t) => ({ name: t, ...TECH_ICONS[t] }));
           return (
             <li key={p.title} className="projects__item">
-              <a
-                className="projects__card projects__card--link"
-                href={p.href}
-                target="_blank"
-                rel="noreferrer noopener"
-              >
+              <article className="projects__card">
                 <span className="projects__num" aria-hidden="true">
                   {num}
                 </span>
                 <div className="projects__body">
                   <h3 className="projects__name">
-                    {p.title}
-                    {p.wip && <span className="projects__badge">WIP</span>}
-                    <HiArrowUpRight
-                      className="projects__arrow"
-                      aria-hidden="true"
-                    />
+                    <a
+                      className="projects__link"
+                      href={p.href}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                    >
+                      {p.title}
+                      {p.wip && <span className="projects__badge">WIP</span>}
+                      <HiArrowUpRight
+                        className="projects__arrow"
+                        aria-hidden="true"
+                      />
+                    </a>
                   </h3>
                   <p className="projects__category">{p.category}</p>
                   {iconEntries.length > 0 && (
@@ -132,8 +87,9 @@ const Projects = () => (
                       </li>
                     ))}
                   </ul>
+                  <ProductLens lens={p.lens} />
                 </div>
-              </a>
+              </article>
             </li>
           );
         })}

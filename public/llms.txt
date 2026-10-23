@@ -17,6 +17,16 @@ React, TypeScript, product engineering, front-end architecture, digital product 
 - STACK Payments — fintech/payments project.
 - Shimmer Bazaar — e-commerce project.
 
+## Product Management
+
+Two pieces of Digital Product Management coursework from Melbourne Business School. Academic work, not affiliated with Aesop, L'Oréal or Netflix. Each page states which research was simulated.
+
+- Rituals: orientation before diagnosis on aesop.com.au — individual PRD (mock exam). All primary research simulated with AI agents; nothing built or launched. https://neilbaksi.github.io/five-days-of-product/#/case-studies/aesop-rituals
+- Connflix: a social club inside Netflix — six-person team project. Press-release quotes, build costs and a 200-persona panel simulated; the 65-person survey was real. https://neilbaksi.github.io/five-days-of-product/#/case-studies/connflix
+- Companion site: https://neilbaksi.github.io/five-days-of-product/
+
+The Projects section adds a short, retrospective product read to each personal project (problem, audience, decisions and trade-offs), written after the fact from READMEs and commit history.
+
 ## Links
 
 - Website: https://snbaksi.com

@@ -1,0 +1,284 @@
+/* ── Product Management Section ── */
+.pm,
+.pm-section {
+  position: relative;
+  z-index: 1;
+  background-color: var(--backgroundColor);
+  padding: 80px 0;
+}
+
+.pm-container {
+  margin: 0 auto;
+}
+
+/* ── Header ── */
+.pm__header {
+  margin-bottom: 3rem;
+}
+
+.pm__title {
+  font-size: 70px;
+  font-weight: 500;
+  margin: 0 0 0.5rem;
+}
+
+.pm__title > span {
+  color: var(--accentColor);
+}
+
+.pm__intro {
+  max-width: 60ch;
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: rgba(230, 237, 243, 0.65);
+}
+
+/* ── Grid ── */
+.pm__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: rgba(94, 234, 212, 0.12);
+  border: 1px solid rgba(94, 234, 212, 0.12);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pm__item {
+  background: var(--backgroundColor);
+  display: flex;
+}
+
+/* ── Card ── */
+.pm__card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.75rem;
+  padding: 2.5rem 2.25rem;
+  width: 100%;
+  position: relative;
+  box-sizing: border-box;
+  transition: background-color 180ms ease;
+}
+
+.pm__card:has(.pm__link:hover, .pm__link:focus-visible) {
+  background: rgba(94, 234, 212, 0.04);
+  box-shadow: inset 0 0 0 1px var(--accentColor);
+}
+
+.pm__num {
+  font-family: "Oxanium", sans-serif;
+  font-size: 2.75rem;
+  font-weight: 500;
+  line-height: 1;
+  color: rgba(230, 237, 243, 0.18);
+  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
+  user-select: none;
+}
+
+.pm__body {
+  min-width: 0;
+}
+
+.pm__kicker {
+  margin: 0 0 0.5rem;
+  font-family: "Oxanium", sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: rgba(230, 237, 243, 0.5);
+}
+
+.pm__name {
+  font-family: "Oxanium", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0 0 0.75rem;
+  color: #e6edf3;
+  transition: color 180ms ease;
+}
+
+.pm__link {
+  display: inline;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.pm__link:focus-visible {
+  outline: none;
+}
+
+/* Stretched link: whole card is the target; secondary links sit above it */
+.pm__link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.pm__arrow {
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  margin-left: 0.4rem;
+  vertical-align: -0.1em;
+  transition: transform 180ms ease;
+}
+
+.pm__card:has(.pm__link:hover, .pm__link:focus-visible) .pm__name {
+  color: var(--accentColor);
+}
+
+.pm__card:has(.pm__link:hover, .pm__link:focus-visible) .pm__arrow {
+  transform: translate(2px, -2px);
+}
+
+.pm__summary {
+  margin: 0 0 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  font-weight: 300;
+  color: rgba(230, 237, 243, 0.65);
+}
+
+.pm__role {
+  margin: 0 0 1rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  font-weight: 300;
+  color: rgba(230, 237, 243, 0.5);
+}
+
+.pm__disclosure {
+  margin: 0 0 1.25rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  font-weight: 300;
+  color: rgba(230, 237, 243, 0.5);
+}
+
+.pm__badge {
+  display: inline-block;
+  margin-right: 0.6rem;
+  padding: 0.2rem 0.45rem;
+  font-family: "Oxanium", sans-serif;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  line-height: 1;
+  color: rgba(230, 237, 243, 0.65);
+  border: 1px solid rgba(230, 237, 243, 0.14);
+  vertical-align: 0.1em;
+}
+
+.pm__links {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pm__links a,
+.pm__hub a {
+  color: rgba(230, 237, 243, 0.85);
+  font-size: 0.875rem;
+  text-decoration: none;
+  display: inline-block;
+  padding: 0.65rem 0;
+}
+
+.pm__hub a {
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.pm__links a:hover,
+.pm__hub a:hover {
+  text-decoration: underline;
+}
+
+.pm__links a:focus-visible,
+.pm__hub a:focus-visible {
+  outline: 1px solid var(--accentColor);
+  outline-offset: 2px;
+}
+
+.pm__hub {
+  margin: 1.5rem 0 0;
+  font-size: 0.875rem;
+  color: rgba(230, 237, 243, 0.65);
+}
+
+/* ── Reduced motion ── */
+@media (prefers-reduced-motion: reduce) {
+  .pm__card,
+  .pm__name,
+  .pm__arrow {
+    transition: none;
+  }
+}
+
+/* ── Responsive ── */
+@media only screen and (max-width: 1400px) {
+  .pm__title {
+    font-size: 50px;
+  }
+
+  .pm__name {
+    font-size: 1.25rem;
+  }
+
+  .pm__num {
+    font-size: 2.25rem;
+  }
+}
+
+@media only screen and (max-width: 900px) {
+  .pm,
+  .pm-section {
+    padding: 50px 0;
+  }
+
+  .pm__title {
+    font-size: 40px;
+    margin-bottom: 0;
+  }
+
+  .pm__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pm__card {
+    padding: 2rem 1.5rem;
+    gap: 1.25rem;
+  }
+
+  .pm__num {
+    font-size: 2rem;
+  }
+
+  .pm__name {
+    font-size: 1.125rem;
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .pm__card {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .pm__num {
+    font-size: 1.5rem;
+  }
+}
