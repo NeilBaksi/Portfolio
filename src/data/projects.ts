@@ -1,9 +1,13 @@
 import type { Project, Source } from "../types/portfolio";
 
-const claudeA = (sources: Source[]) => ({
+// Neil confirmed every project was built with Claude as pair programmer.
+const claudeA = (sources: Source[] = []) => ({
   text: "Built with Claude Code as pair programmer.",
-  confidence: "evidenced" as const,
-  sources,
+  confidence: "confirmed" as const,
+  sources: [
+    ...sources,
+    { kind: "neil", ref: "Neil confirmed in session 2026-10-23" } as Source,
+  ],
 });
 
 export const PROJECTS: Project[] = [
@@ -13,7 +17,11 @@ export const PROJECTS: Project[] = [
     tools: ["React", "TypeScript", "Tailwind", "Vite"],
     href: "https://neilbaksi.github.io/AI-Native-Marketing/",
     lens: {
-      // TODO(Neil): problem. Why a handbook rather than notes, and what gap in the course did it fill?
+      problem: {
+        text: "Course knowledge worth turning into a handbook that anyone can use to learn.",
+        confidence: "confirmed",
+        sources: [{ kind: "neil", ref: "Neil confirmed in session 2026-10-23" }],
+      },
       audience: {
         text: "A marketer who has never touched AI, an engineer who has never touched marketing, a student, or a CMO.",
         confidence: "evidenced",
@@ -40,10 +48,9 @@ export const PROJECTS: Project[] = [
       ],
       differently: [
         {
-          // TODO(Neil): draft only. Confirm this is your view before it renders.
           text: "I'd check the reader list with two or three real readers before writing 59 pages.",
-          confidence: "todo",
-          sources: [],
+          confidence: "confirmed",
+          sources: [{ kind: "neil", ref: "Neil confirmed in session 2026-10-23" }],
         },
       ],
       claude: claudeA([{ kind: "doc", ref: "AI-Native-Marketing CLAUDE.md" }]),
@@ -56,7 +63,11 @@ export const PROJECTS: Project[] = [
     tools: ["React", "TypeScript", "Tailwind", "Vite"],
     href: "https://neilbaksi.github.io/five-days-of-product/",
     lens: {
-      // TODO(Neil): problem. Who asked for it, or who in the class used it? No usage numbers without a source.
+      problem: {
+        text: "A place to learn the course for myself, and for anyone else who wants to learn it.",
+        confidence: "confirmed",
+        sources: [{ kind: "neil", ref: "Neil confirmed in session 2026-10-23" }],
+      },
       audience: {
         text: "Anyone who wants the course fundamentals fast.",
         confidence: "evidenced",
@@ -80,7 +91,6 @@ export const PROJECTS: Project[] = [
           sources: [{ kind: "code", ref: "src/data/caseStudies/aesop.ts and connflix.ts disclosures" }],
         },
       ],
-      // TODO(Neil): differently. Nothing drafted.
       claude: claudeA([
         { kind: "commit", ref: "five-days-of-product: one Co-Authored-By: Claude trailer, .claude/ directory" },
       ]),
@@ -98,7 +108,11 @@ export const PROJECTS: Project[] = [
         confidence: "evidenced",
         sources: [{ kind: "readme", ref: "finnder README: “No endless scrolling, no decision paralysis”" }],
       },
-      // TODO(Neil): audience. Who was it for (you and a partner? friends?).
+      audience: {
+        text: "Me, my friends and anyone with the link. A fun experiment from when I first started using Claude.",
+        confidence: "confirmed",
+        sources: [{ kind: "neil", ref: "Neil confirmed in session 2026-10-23" }],
+      },
       decisions: [
         {
           text: "The first right swipe wins and ends the search.",
@@ -123,10 +137,9 @@ export const PROJECTS: Project[] = [
       ],
       differently: [
         {
-          // TODO(Neil): draft only. Confirm before it renders.
           text: "I'd define a success signal, such as time to first right swipe, before adding filters, and track Google Places cost per session.",
-          confidence: "todo",
-          sources: [],
+          confidence: "confirmed",
+          sources: [{ kind: "neil", ref: "Neil confirmed in session 2026-10-23" }],
         },
       ],
       claude: claudeA([{ kind: "commit", ref: "finnder: 6 commits with Co-Authored-By: Claude" }]),
@@ -140,9 +153,8 @@ export const PROJECTS: Project[] = [
     href: "https://vow-app-two.vercel.app/",
     wip: true,
     // Lens drawn from the concept deck only. The app repo was not reviewed.
-    // TODO(Neil): what is live in the app versus the deck, and which MVP cuts you made.
+    // TODO(Neil): which MVP cuts you made (optional).
     // TODO(Neil): the deck's “Where Vow would win” scores (e.g. “Design quality 92”) are unsourced. Never cited here.
-    // TODO(Neil): Claude line. Only if the app (not just the deck) was built with Claude.
     lens: {
       problem: {
         text: "Couples plan across a wedding website, a budget spreadsheet, inspiration boards, supplier directories and group chats.",
@@ -165,7 +177,13 @@ export const PROJECTS: Project[] = [
           confidence: "evidenced",
           sources: [{ kind: "doc", ref: "vow concept deck, roadmap and go-to-market" }],
         },
+        {
+          text: "Shipped a working MVP, then parked the project to pick up later.",
+          confidence: "confirmed",
+          sources: [{ kind: "neil", ref: "Neil confirmed in session 2026-10-23" }],
+        },
       ],
+      claude: claudeA(),
       drawnFrom: "the concept deck and its commit history (app repo not reviewed)",
     },
   },
@@ -175,8 +193,11 @@ export const PROJECTS: Project[] = [
     tools: ["React", "TypeScript", "Tailwind"],
     href: "https://neilbaksi.github.io/prompt-toolkit/",
     lens: {
-      // TODO(Neil): problem. What prompted it (classmates? a workshop?).
-      // TODO(Neil): Claude line. The “audit + critique findings” commit suggests Claude skills, but that is an inference.
+      problem: {
+        text: "To help my friends get better at prompting.",
+        confidence: "confirmed",
+        sources: [{ kind: "neil", ref: "Neil confirmed in session 2026-10-23" }],
+      },
       audience: {
         text: "Analysts, consultants, MBAs and graduates who use AI for client-ready drafts.",
         confidence: "evidenced",
@@ -195,12 +216,19 @@ export const PROJECTS: Project[] = [
           sources: [{ kind: "commit", ref: "prompt-toolkit 2026-07-25 “Add The Tools section…”" }],
         },
         {
-          // TODO(Neil): why you renamed Toolkit to Starter Pack.
           text: "Renamed it from Toolkit to Prompt Starter Pack, and put each tool's real use cases in a collapsible section.",
           confidence: "evidenced",
           sources: [{ kind: "commit", ref: "prompt-toolkit 2026-07-25 “Add per-tool Real use cases accordion; rebrand…”" }],
         },
       ],
+      differently: [
+        {
+          text: "Parts of it may be out of date by now.",
+          confidence: "confirmed",
+          sources: [{ kind: "neil", ref: "Neil confirmed in session 2026-10-23" }],
+        },
+      ],
+      claude: claudeA(),
       drawnFrom: "README, design notes and commit history",
     },
   },
@@ -210,7 +238,6 @@ export const PROJECTS: Project[] = [
     tools: ["React", "TypeScript", "Vite"],
     href: "https://wordle-baksi.vercel.app/",
     lens: {
-      // TODO(Neil): Claude line. No evidence found.
       audience: {
         text: "My mum, who loves Wordle.",
         confidence: "evidenced",
@@ -226,16 +253,18 @@ export const PROJECTS: Project[] = [
           ],
         },
         {
-          // TODO(Neil): why you removed it.
-          text: "Removed the share button.",
-          confidence: "evidenced",
-          sources: [{ kind: "commit", ref: "wordle 2026-05-11 “…remove share button”" }],
+          text: "Removed the share button, as I didn't see the need for it.",
+          confidence: "confirmed",
+          sources: [
+            { kind: "commit", ref: "wordle 2026-05-11 “…remove share button”" },
+            { kind: "neil", ref: "Neil confirmed in session 2026-10-23" },
+          ],
         },
         {
-          // TODO(Neil): why you added Spanish.
-          text: "Built with themes, hints and a hard mode, and added Spanish later.",
-          confidence: "evidenced",
-          sources: [
+          text: "Built with themes, hints and a hard mode, and added Spanish later so my Hispanic friends could play too.",
+          confidence: "confirmed",
+          sources: [{ kind: "neil", ref: "Neil confirmed in session 2026-10-23" },
+            
             { kind: "commit", ref: "wordle 2026-05-10 “Wordle — custom build with themes, hints, and hard mode”" },
             { kind: "commit", ref: "wordle 2026-05-12 “Add Spanish language support”" },
           ],
@@ -243,13 +272,13 @@ export const PROJECTS: Project[] = [
       ],
       differently: [
         {
-          // TODO(Neil): confirm. Code-evidenced fact: the daily word is keyed to the UTC date (new Date().toISOString()),
-          // so in Sydney it rolls over mid-morning, not at midnight.
+          // Code-evidenced: daily word is keyed to new Date().toISOString() (UTC); in Sydney it rolls over mid-morning.
           text: "The daily word resets on the UTC date, so in Sydney it changes mid-morning. I'd reset it on the player's local day.",
-          confidence: "todo",
-          sources: [{ kind: "code", ref: "wordle api/daily-word.ts line 17" }],
+          confidence: "confirmed",
+          sources: [{ kind: "neil", ref: "Neil confirmed in session 2026-10-23" }],
         },
       ],
+      claude: claudeA(),
       drawnFrom: "README, commit history and code",
     },
   },
@@ -259,7 +288,11 @@ export const PROJECTS: Project[] = [
     tools: ["React", "TypeScript", "Tailwind", "Vite"],
     href: "https://neilbaksi.github.io/linktree/",
     lens: {
-      // TODO(Neil): differently and Claude line. Nothing found.
+      audience: {
+        text: "Me. A personal project from 2021 that I rebuilt with Claude and made better.",
+        confidence: "confirmed",
+        sources: [{ kind: "neil", ref: "Neil confirmed in session 2026-10-23" }],
+      },
       problem: {
         text: "The 2021 version stored links in Firestore. Its rules had expired, and a bug reset the links to empty on every load.",
         confidence: "evidenced",
@@ -281,6 +314,7 @@ export const PROJECTS: Project[] = [
           ],
         },
       ],
+      claude: claudeA(),
       drawnFrom: "README and commit history",
     },
   },

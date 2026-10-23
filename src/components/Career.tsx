@@ -15,23 +15,22 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>MBA Candidate</h4>
+                <h4>MBA</h4>
                 <h5>Melbourne Business School · Kellogg Exchange</h5>
               </div>
-              <h3>NOW</h3>
+              <h3>2024-26</h3>
             </div>
             <p>
-              MBA candidate at Melbourne Business School, currently on exchange
-              at Kellogg School of Management, Northwestern University.
-              Completing the program in 2 years part-time alongside continuous
-              full-time work at Optus. Focused on product strategy, AI-Native
+              MBA from Melbourne Business School, with an exchange at Kellogg
+              School of Management, Northwestern University. Completed part-time
+              over two years alongside continuous full-time work at Optus. Focused on product strategy, AI-Native
               Marketing, pricing, and launching new products.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Senior Product Engineer</h4>
+                <h4>Software Engineer · Frontend focus</h4>
                 <h5>Optus (Singtel Group) · Australia's #2 telecom</h5>
               </div>
               <h3>2023-NOW</h3>

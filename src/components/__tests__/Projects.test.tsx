@@ -61,16 +61,13 @@ describe("Projects", () => {
     document
       .querySelectorAll("details.projects__lens")
       .forEach((d) => expect(d).not.toHaveAttribute("open"));
-    expect(document.body.textContent).not.toMatch(/UTC date|success signal/i);
+    expect(document.body.textContent).not.toMatch(/TODO/);
   });
 
-  it("puts the Claude line on only Finnder, AI-Native Marketing and Five Days", () => {
-    const withClaude = PROJECTS.filter((p) => p.lens?.claude?.confidence !== undefined && p.lens.claude.confidence !== "todo")
-      .map((p) => p.title)
-      .sort();
-    expect(withClaude).toEqual(
-      ["AI-Native Marketing", "Finnder", "Five Days of Product"].sort()
-    );
+  it("shows the Claude line on every project (confirmed by Neil)", () => {
+    PROJECTS.forEach((p) => {
+      expect(p.lens?.claude?.confidence).toBe("confirmed");
+    });
   });
 
   it("does not reuse the Vow deck scores", () => {

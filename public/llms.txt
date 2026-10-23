@@ -1,10 +1,10 @@
 # Neil Baksi
 
-> Product Engineer and MBA candidate. 7+ years building customer-facing digital products in telecom, fintech, and e-commerce.
+> Software engineer with a frontend focus, and MBA graduate. 7+ years building customer-facing digital products in telecom, fintech, and e-commerce.
 
 ## About
 
-Neil Baksi is a product engineer with experience at Optus (Singtel) and Limepay (BNPL/fintech), currently an MBA candidate at Melbourne Business School (Kellogg School of Management exchange). He builds full-stack, customer-facing digital products across telecom, fintech, and e-commerce.
+Neil Baksi is a software engineer (frontend focus) with experience at Optus (Singtel) and Limepay (BNPL/fintech), an MBA graduate of Melbourne Business School (Kellogg School of Management exchange). He builds full-stack, customer-facing digital products across telecom, fintech, and e-commerce.
 
 ## Skills
 

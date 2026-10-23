@@ -32,7 +32,6 @@ export const CASE_STUDIES: CaseStudyCard[] = [
     disclosure:
       "The press-release quotes, build costs and 200-persona panel were simulated. The 65-person survey was real. Academic coursework, not affiliated with Netflix.",
     href: `${FIVE_DAYS}#/case-studies/connflix`,
-    // TODO(Neil): confirm your teammate is happy for their GitHub Pages prototype to be linked.
     links: [
       { label: "Team prototype", href: "https://yadavsaloni7.github.io/DPM/" },
     ],
