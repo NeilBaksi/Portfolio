@@ -1,16 +1,16 @@
 # Graph Report - Portfolio  (2026-10-23)
 
 ## Corpus Check
-- 53 files · ~99,210 words
+- 53 files · ~99,363 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 377 nodes · 535 edges · 26 communities (23 shown, 3 thin omitted)
+- 378 nodes · 537 edges · 26 communities (23 shown, 3 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 13 edges (avg confidence: 0.75)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `db43eff5`
+- Built from commit: `55eb30ac`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -91,8 +91,8 @@ Cohesion: 0.09
 Nodes (10): castObject(), emscripten_realloc_buffer(), _emscripten_resize_heap(), ensureString(), getHeapMax(), intArrayFromString(), lengthBytesUTF8(), stringToUTF8Array() (+2 more)
 
 ### Community 6 - "Scene.tsx"
-Cohesion: 0.10
-Nodes (28): App(), CharacterModel, MainContainer, Scene(), createBoneAction(), filterAnimationTracks(), setAnimations(), setCharacter() (+20 more)
+Cohesion: 0.09
+Nodes (29): App(), CharacterModel, MainContainer, Scene(), createBoneAction(), filterAnimationTracks(), setAnimations(), setCharacter() (+21 more)
 
 ### Community 7 - "compilerOptions"
 Cohesion: 0.09
