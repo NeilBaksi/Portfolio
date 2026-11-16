@@ -147,6 +147,43 @@ export const PROJECTS: Project[] = [
     },
   },
   {
+    title: "LockIn",
+    category: "Side Project · Gym Tracker (PWA)",
+    tools: ["React", "TypeScript", "Vite"],
+    href: "https://lock-in-eta-orpin.vercel.app/",
+    lens: {
+      problem: {
+        text: "Logging sets mid-workout, one-handed and between sets, without typing.",
+        confidence: "evidenced",
+        sources: [{ kind: "doc", ref: "LockIn PRODUCT.md, Operating Context and Product Purpose" }],
+      },
+      audience: {
+        text: "Me first, then anyone who wants a private gym tracker.",
+        confidence: "evidenced",
+        sources: [{ kind: "doc", ref: "LockIn PRODUCT.md, Users" }],
+      },
+      decisions: [
+        {
+          text: "Private by construction: no account, no ads, no tracking, and workout data stays on the phone. Backup and restore is a JSON file.",
+          confidence: "evidenced",
+          sources: [{ kind: "doc", ref: "LockIn PRODUCT.md, Positioning and Capabilities Constraints" }],
+        },
+        {
+          text: "Offline-first and installable on an iPhone's Home Screen, with prefilled sets so the default path is a tick.",
+          confidence: "evidenced",
+          sources: [{ kind: "doc", ref: "LockIn PRODUCT.md, Platform and Product Principles" }],
+        },
+        {
+          text: "Rebuilt from the open-source opengym (AGPL-3.0) with iOS-native ergonomics, and kept its exercise catalogue as text only. The exercise media licence forbids committing it to a public repo.",
+          confidence: "evidenced",
+          sources: [{ kind: "doc", ref: "LockIn PRODUCT.md, Positioning and Capabilities Constraints; NOTICE.md" }],
+        },
+      ],
+      claude: claudeA(),
+      drawnFrom: "the product brief (the code is in a private repo)",
+    },
+  },
+  {
     title: "Vow",
     category: "Side Project · Web App",
     tools: ["React", "TypeScript", "Supabase", "Vite"],
