@@ -1,10 +1,19 @@
 import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
+import { createRoot, hydrateRoot } from "react-dom/client";
 import App from "./App.tsx";
 import "./index.css";
 
-createRoot(document.getElementById("root")!).render(
+const container = document.getElementById("root")!;
+const app = (
   <StrictMode>
     <App />
   </StrictMode>
 );
+
+// The saved HTML is the desktop layout (see MainContainer). Hydrate it on
+// desktop widths; on narrower screens render from scratch, as before.
+if (container.hasChildNodes() && window.innerWidth > 1024) {
+  hydrateRoot(container, app);
+} else {
+  createRoot(container).render(app);
+}

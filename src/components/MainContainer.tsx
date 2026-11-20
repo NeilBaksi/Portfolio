@@ -15,9 +15,15 @@ import setSplitText from "./utils/splitText";
 const TechStack = lazy(() => import("./TechStack"));
 
 const MainContainer = ({ children }: PropsWithChildren) => {
+  // No `window` while pre-rendering at build time: the saved HTML is the
+  // desktop layout. main.tsx only hydrates that HTML on desktop widths, so
+  // the first client render always agrees with it.
   const [isDesktopView, setIsDesktopView] = useState<boolean>(
-    window.innerWidth > 1024
+    typeof window === "undefined" ? true : window.innerWidth > 1024
   );
+  // TechStack is a WebGL canvas, so it is mounted after load, not pre-rendered.
+  const [clientReady, setClientReady] = useState(false);
+  useEffect(() => setClientReady(true), []);
 
   useEffect(() => {
     const resizeHandler = () => {
@@ -47,7 +53,7 @@ const MainContainer = ({ children }: PropsWithChildren) => {
             <Work />
             <ProductManagement />
             <Projects />
-            {isDesktopView && (
+            {isDesktopView && clientReady && (
               <Suspense fallback={<div>Loading....</div>}>
                 <TechStack />
               </Suspense>
