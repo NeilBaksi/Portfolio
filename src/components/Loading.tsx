@@ -2,7 +2,14 @@ import { useEffect, useState } from "react";
 import "./styles/Loading.css";
 import { useLoading } from "../context/LoadingProvider";
 
-import Marquee from "react-fast-marquee";
+import MarqueeImport from "react-fast-marquee";
+
+// react-fast-marquee ships CommonJS; under Vite 8 the default import can arrive
+// as the module namespace ({ default }) instead of the component.
+const Marquee = (
+	(MarqueeImport as unknown as { default?: typeof MarqueeImport }).default ??
+	MarqueeImport
+) as typeof MarqueeImport;
 
 const Loading = ({ percent }: { percent: number }) => {
 	const { setIsLoading } = useLoading();
