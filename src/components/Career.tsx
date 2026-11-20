@@ -33,13 +33,13 @@ const Career = () => {
                 <h4>Software Engineer · Frontend focus</h4>
                 <h5>Optus (Singtel Group) · Australia's #2 telecom</h5>
               </div>
-              <h3>2023-NOW</h3>
+              <h3>2023-26</h3>
             </div>
             <p>
               Drove the highest single-day revenue day in Optus e-commerce
-              history by leading the Apple iPhone launch. Own Optus's Salesforce
+              history by leading the Apple iPhone launch. Owned Optus's Salesforce
               platform footprint (SFCC + SFMC) plus Adobe Experience Manager and
-              Optimizely. Act as the early-stage feasibility gate for marketing,
+              Optimizely. Acted as the early-stage feasibility gate for marketing,
               sales ops, growth, and analytics partners across 6 e-commerce
               squads.
             </p>
@@ -47,7 +47,7 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Product Engineer</h4>
+                <h4>Software Engineer</h4>
                 <h5>Limepay</h5>
               </div>
               <h3>2020-22</h3>
@@ -77,7 +77,7 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Lead Product Engineer</h4>
+                <h4>Lead Software Engineer</h4>
                 <h5>Goodscast (EnterOffer)</h5>
               </div>
               <h3>2019-20</h3>

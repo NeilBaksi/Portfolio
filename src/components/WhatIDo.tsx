@@ -127,7 +127,7 @@ const WhatIDo = () => {
               <h3>MARKETING TECHNOLOGY</h3>
               <h4>Salesforce + AEM + Optimizely</h4>
               <p>
-                Operate the marketing-tech stack at Optus — Salesforce Commerce
+                Operated the marketing-tech stack at Optus — Salesforce Commerce
                 Cloud, Salesforce Marketing Cloud, Adobe Experience Manager,
                 Optimizely — instrumented for analytics across the full GTM
                 surface.
