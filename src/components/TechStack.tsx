@@ -39,6 +39,9 @@ const sphereGeometry = new THREE.SphereGeometry(1, 28, 28);
 const spheres = [...Array(40)].map(() => ({
   scale: [0.7, 1, 0.8, 1, 1][Math.floor(Math.random() * 5)],
 }));
+// One random roll per sphere, fixed at load so materials stay stable across renders.
+const sphereRolls = spheres.map(() => Math.random());
+
 
 type SphereProps = {
   vec?: THREE.Vector3;
@@ -175,7 +178,6 @@ const TechStack = () => {
         })
     );
   }, []);
-
   return (
     <div className="techstack">
       <h2> My Techstack</h2>
@@ -203,7 +205,7 @@ const TechStack = () => {
             <SphereGeo
               key={i}
               {...props}
-              material={materials[Math.floor(Math.random() * materials.length)]}
+              material={materials[Math.floor(sphereRolls[i] * materials.length)]}
               isActive={isActive}
             />
           ))}
