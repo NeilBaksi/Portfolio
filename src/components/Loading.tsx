@@ -69,16 +69,16 @@ const Loading = ({ percent }: { percent: number }) => {
 				</div>
 				<div className="loading-marquee loading-marquee--2">
 					<Marquee speed={60} direction="right">
-						<span> MBA Candidate</span> <span>Fintech Builder</span>
+						<span> MBA Graduate</span> <span>Fintech Builder</span>
 						<span> UX Enthusiast</span> <span>Digital Craftsman</span>
-						<span> MBA Candidate</span> <span>Fintech Builder</span>
+						<span> MBA Graduate</span> <span>Fintech Builder</span>
 					</Marquee>
 				</div>
 				<div className="loading-marquee loading-marquee--3">
 					<Marquee speed={50}>
-						<span> Product Engineer</span> <span>MBA Candidate</span>
+						<span> Product Engineer</span> <span>MBA Graduate</span>
 						<span> Problem Solver</span> <span>System Thinker</span>
-						<span> Product Engineer</span> <span>MBA Candidate</span>
+						<span> Product Engineer</span> <span>MBA Graduate</span>
 					</Marquee>
 				</div>
 				<div className="loading-marquee loading-marquee--4">
