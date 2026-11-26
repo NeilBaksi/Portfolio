@@ -28,7 +28,13 @@ export type Project = {
 };
 
 export type CaseStudyCard = {
-  slug: "aesop-rituals" | "connflix";
+  slug:
+    | "aesop-rituals"
+    | "connflix"
+    | "synthetic-users"
+    | "ai-feature-decision"
+    | "reverse-prds"
+    | "experiment-decision-card";
   kicker: string;
   title: string;
   summary: string;
